@@ -1,0 +1,143 @@
+[Deadlines]
+assignment ki deadline kya hai
+submit karne ki last date kab hai
+submission extend ho sakti hai
+kal tak report jama karwani hai
+project ki due date bata do
+aaj raat tak upload krna hai
+assignment submit krne ka time
+lab report ki deadline barha do
+portal pe submission kab band hogi
+homework dene ki akhri tareekh
+file kis waqt tak submit karein
+sir ne date extend ki hai
+task jama karne ki last date
+deadline aj hai ya kal
+project submission ka waqt
+kab tak assignment upload karun
+---
+asignment ki dedline kab hai
+final report jama krwanay ki date
+submision extend ho gi ya nahi
+aaj midnight tak submit karna tha
+last date for the lab task
+
+[Rooms]
+class kis room mein hai
+lab ka room number kya hai
+aaj wali class kidhar hai
+lecture kahan hoga
+seminar ki location bhejo
+kis block mein jana hai
+room change ho gaya hai
+dsa lab kaunsi floor pe hai
+venue confirm kr do
+classroom number bata do
+campus mein hall kidhar hai
+meeting ka venue kya hai
+lecture theatre ka rasta
+class ki location kya hai
+lab konsay block mai hai
+aj class kahan ho rahi
+---
+aaj lecture kis room main hoga
+lab ki locashan bta do
+konsa block hai seminar ka
+venue kidhr hai bhai
+classrum ka nmbr?
+
+[Transport]
+bus kitne baje nikle gi
+shuttle late hai kya
+van aa gayi hai
+aj bus ka route kya hai
+pickup point pe kon hai
+campus se ghar lift chahiye
+bus stop kahan hai
+kal ki ride mil sakti hai
+driver ne van rok di
+shuttle ki timing bhejo
+bus nikal gai kya
+transport office ka number
+carpool karna hai kisi ne
+van wale ko call karo
+university ki bus kab aye gi
+shuttle stop kidhar hai
+---
+shutle kab niklay gi
+van wala abhi aya nai
+campus tk lift milay gi
+bus ka time btao
+pick up pount kahan ha
+
+[Lost & found]
+mera wallet gum gaya
+kisi ko keys mili hain
+library mein bag reh gaya
+student card kho gaya hai
+charger mila hai kisi ka
+meri bottle lab mein reh gai
+phone nahi mil raha
+airpods gum ho gaye
+id card mila hai
+black bag kisi ne dekha
+notebook kho gayi hai
+wallet mila to bata dena
+chabiyan kis ko mili hain
+canteen mein watch reh gayi
+kisi ka charger reh gaya hai
+mera calculator nahi mil raha
+---
+kisi ko walet mila kya
+meri keys lab mai reh gayin
+id card gum hogya
+black phone kisne dekha
+bottle kahin kho gyi
+
+[Study material]
+slides share kar do
+notes mil sakte hain
+lecture ki pdf bhejo
+past papers chahiye
+kisi ke paas book hai
+dsa ki recording send kro
+handouts ka link bhej do
+sir ki slides hain kisi ke paas
+lab manual ki file bhejo
+chapter ke notes send krna
+previous paper share krdo
+pdf ka link chahiye
+kal ka lecture record hua tha
+maths ke solved questions hain
+book ki soft copy bhej do
+quiz ke liye material chahiye
+---
+slids snd krdo plz
+calculus k notess milain ge
+manual ki pdf dedo
+last year ka paper hai
+lec ki recoding share kro
+
+[Team search]
+group mein ek member chahiye
+project ke liye team banani hai
+koi partner mil sakta hai
+mujhe group mein add kar lo
+kis ki team mein jagah hai
+pair banana hai lab ke liye
+hamare group mein slot khali hai
+member ki zarurat hai
+project partner dhoond raha hun
+kisi ko teammate chahiye
+team join karni hai
+ek banda aur le lo
+group complete hai kya
+hackathon ke liye team
+lab ka partner kon hai
+do members aur chahiye
+---
+grp me jaga hai?
+aik membr aur chahiye
+project ka partnr mil gya
+mujhe team mai le lo
+koi pair banaye ga

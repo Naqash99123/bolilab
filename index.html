@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoliLab — Roman Urdu intent explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f7ef;color:#20201f;font:16px/1.5 Arial,sans-serif}
+main{margin:auto;max-width:1080px;padding:0 24px 48px}header,aside,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:2px solid}header strong{font-size:24px;letter-spacing:-1px}
+em{color:#b83f23;font-style:normal}small,label,th{font:bold 12px monospace;text-transform:uppercase;letter-spacing:1px}
+h1{font:normal clamp(40px,6vw,72px)/1.02 Georgia,serif;letter-spacing:-2px;margin:36px 0 12px}
+p{margin:6px 0 19px;color:#4c5049}section{padding:24px 0;border-top:1px solid #ccc9bd}
+textarea{margin:12px 0;width:100%;border:1px solid #b6b5ac;background:#fffef9;color:inherit;resize:vertical;min-height:92px;padding:18px;font:22px Georgia,serif;border-radius:10px}
+button{cursor:pointer;background:transparent;border:1px solid #b6b5ac;border-radius:24px;padding:9px 14px;font:inherit;font-size:14px;color:inherit}
+button:hover,button:focus-visible{background:#f7e1cf}button.active{background:#20201f;color:white}
+.choices{display:flex;flex-wrap:wrap;gap:7px}
+#result{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
+article{padding:24px;background:#1c4038;color:white;border-radius:14px;min-width:0}
+article:first-child{background:#efece1;color:#222}article h2{font:normal 33px Georgia;margin:8px 0}
+article .bar{background:#ffffff22;border-radius:8px;margin:6px 0 12px;height:8px}
+article:first-child .bar{background:#dbd8ce}
+i{display:block;background:#c8ee9a;border-radius:8px;height:100%;transition:width .2s}article:first-child i{background:#bd492b}
+blockquote{margin:12px 0 0;font:italic 19px Georgia}article footer{border-top:1px solid #8888;margin-top:18px;padding-top:15px}
+h2{margin:6px 0}mark{background:#f8d9ad;padding:3px 6px;border-radius:4px;font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}td,th{text-align:left;border-bottom:1px solid #d4d2c7;padding:9px 4px}td:first-child{width:40%}td button{text-align:left;border:none;padding:4px;text-decoration:underline}
+.miss{color:#a73520;font-weight:600}.scroll{overflow:auto}#total{font-size:21px;margin:16px 0}#impact button{border-radius:6px}
+@media(max-width:680px){#result{grid-template-columns:1fr}main{padding:0 16px 30px}article{padding:18px}header{padding:14px 0}}
+</style>
+<main>
+<header><strong>Boli<em>Lab</em></strong><small>Roman Urdu &nbsp; / &nbsp; Campus messages</small></header>
+<h1>Same sawaal, <em>different spelling.</em></h1>
+<p>Try a campus message in Roman Urdu or English. Compare exact words with character fragments.</p>
+<label for="message">Your message</label>
+<textarea id="message" maxlength="250" rows="2" spellcheck="false">lab ki locashan bta do</textarea>
+<aside><div class="choices" id="samples"></div><button id="damage">Drop letters ↘</button></aside>
+<div id="result" aria-live="polite"></div>
+<p>Scores show similarity to the closest three examples per topic. They are not probabilities. A close call or weak match gets a review flag.</p>
+<section><small>Word removal experiment</small><h2>What changed the prediction?</h2>
+<p id="why"></p><div class="choices" id="impact"></div></section>
+<section><div class="row"><h2>Test bench</h2><div class="choices"><button id="original" class="active">Original</button><button id="noisy">Missing letters</button></div></div>
+<div id="total"></div>
+<p>30 synthetic test messages, separate from 96 training examples. The spelling test deletes the third letter of each word with four or more letters. Red marks an error. Scores count the first choice even when flagged for review.</p>
+<label><input type="checkbox" id="errors"> Show errors only</label>
+<div class="scroll"><table><thead><tr><th>Load message</th><th>Expected</th><th>Words</th><th>Fragments</th></tr></thead><tbody id="cases"></tbody></table></div>
+</section>
+<small>Offline demo &nbsp; / &nbsp; Nothing you type is stored or sent.</small>
+</main>
+<script src="data.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</html>
